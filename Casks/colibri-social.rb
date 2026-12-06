@@ -1,8 +1,8 @@
 cask "colibri-social" do
-  version "0.7.6"
-  sha256 "b760d1597c4c1d3557cdd46c41e32ce9f427c1fb025bb902bef5678176c5176b"
+  version "0.8.0"
+  sha256 "14b9e603d059a0e2d7507464ab40cfd2dc660693fb3ce9cc140265538d8520b7"
 
-  url "https://github.com/colibri-social/colibri.social/releases/download/v0.7.6/Colibri.Social_0.7.6_universal.dmg"
+  url "https://github.com/colibri-social/colibri.social/releases/download/v0.8.0/Colibri.Social_0.8.0_universal.dmg"
   name "Colibri Social"
   desc "Next-generation social chat app built on the AT Protocol"
   homepage "https://colibri.social"
